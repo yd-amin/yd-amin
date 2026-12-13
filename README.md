@@ -1,10 +1,10 @@
 ### Hi there 👋
 
-I'm an Electrical Engineering student passionate about embedded systems, industrial automation, and building clean software tools.
+I'm an Engineering student interested in **electronics, programming, and automation**.
 
-- 🔭 **Currently working on:** Automation scripts, packet analysis tools, and embedded firmware.
-- 🌱 **Currently learning:** Low-level microcontroller programming and system architecture.
-- ⚡ **Interests:**  Electronics, code, robotics, and signal processing.
+- 🔭 **Currently working on:** Automation scripts, data analysis tools, and hardware/software projects.
+- 🌱 **Currently learning:** Microcontroller programming, circuit design, and software architecture.
+- ⚡ **Interests:** Electronics, programming, robotics, and signal processing.
 
 #### 🛠 Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
